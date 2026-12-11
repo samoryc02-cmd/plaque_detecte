@@ -95,3 +95,4 @@ if file:
     if rows:
         st.dataframe(pd.DataFrame(rows), use_container_width=True)
     else:
+        st.warning("Aucune plaque detectee. Essayez de baisser le seuil de confiance.")
